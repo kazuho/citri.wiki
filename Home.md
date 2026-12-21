@@ -14,5 +14,5 @@ hardware and specialized for it.
 | Qwen4 on RX 7900 XTX (coming soon) | Radeon RX 7900 XTX (24 GB) | Linux | Qwen4-35B-A3B GSQ-RCO-IQ3_XXS | @kazuho | | Until then, [Citron](https://github.com/kazuho/citron) |
 
 If you maintain an engine, add it to this table. Ports of Citron, the
-predecessor of the Qwen4 engines, are listed on the
-[Citron wiki](https://github.com/kazuho/citron/wiki).
+predecessor of the Qwen4 engines, are listed on the legacy
+[wiki of the Qwen4 on RX 7900 XTX engine](https://github.com/kazuho/citri-qwen4-rx7900xtx/wiki).
