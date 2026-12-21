@@ -1,13 +1,11 @@
-The original developer (@kazuho) does not intend to support hardware he does
-not have access to, for two reasons:
+Citri aims for the best performance on each combination of model and
+hardware: an engine for one combination, developed by people who have that
+hardware and specialized for it.
 
 * The speed of an engine can be maintained only by people who have access to
   the real devices.
 * Supporting multiple devices leads to abstractions, which hinder
   hardware-specific optimizations.
-
-Each Citri engine runs one model family on one kind of hardware, and is
-maintained by its developer:
 
 | Engine | Hardware | OS | Model | Developer | Install | Notes |
 |---|---|---|---|---|---|---|
